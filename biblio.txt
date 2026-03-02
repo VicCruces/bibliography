@@ -11,6 +11,9 @@ https://pubs.aip.org/aip/jcp/article/158/8/084111/2868881/A-short-blanket-dilemm
 ## LES:
 https://www.nature.com/articles/s41524-025-01577-7
 
+## NEQUIP-ALLEGRO:
+https://www.nature.com/articles/s41467-023-36329-y
+
 ## NEQUIP-LES:
 https://pubs.acs.org/doi/pdf/10.1021/acs.jctc.5c01400?ref=article_openPDF
 
