@@ -1,0 +1,25 @@
+## Behler-Parrinello:
+https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.98.146401
+
+## CAGO:
+https://www.nature.com/articles/s41524-025-01703-5
+
+## MLPs limitations & TRAINNING MLPs:
+https://openreview.net/forum?id=A8pqQipwkt
+https://pubs.aip.org/aip/jcp/article/158/8/084111/2868881/A-short-blanket-dilemma-for-a-state-of-the-art
+
+## LES:
+https://www.nature.com/articles/s41524-025-01577-7
+
+## NEQUIP-LES:
+https://pubs.acs.org/doi/pdf/10.1021/acs.jctc.5c01400?ref=article_openPDF
+
+## MACE introduction:
+https://arxiv.org/abs/2206.07697
+
+## MACE-SYMMETRIX: r2scan + CCSD(T)
+https://pubs.acs.org/doi/10.1021/acs.jctc.5c01377?ref=PDF
+
+## PI + DFT:
+https://pubs.acs.org/doi/10.1021/acs.jpclett.7b00391
+
